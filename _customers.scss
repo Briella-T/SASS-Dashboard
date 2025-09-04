@@ -1,0 +1,15 @@
+@use 'variables' as v;
+@mixin box-style{
+    width: 200px;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    font-family: v.$primary-font;
+    font-weight: bold;
+}
+
+.white-box-customer{
+    @include box-style;
+    background-color: white;
+}
